@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Caches & Compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment configurations and Secrets
+.env
+.env.local
+.env.*.local
+.vscode/
+
+# Ignore local DS_Store (Mac OS)
+.DS_Store
+Thumbs.db
